@@ -3,9 +3,9 @@ title: 700 Calorie Shrimp Rice Broccoli Avocado Bowl
 intended_meal: dinner
 servings: 1
 calories: 700
-protein_g: 50
-fiber_g: 16
-calorie_note: Approximate; varies by shrimp size, avocado size, rice yield, and sauce amounts.
+protein_g: 85
+fiber_g: 15
+calorie_note: Approximate; assumes 360 calories per 16 oz shrimp package; varies by brand, avocado size, rice yield, and sauce amounts.
 tags:
   - high-protein
   - high-fiber
@@ -23,8 +23,8 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 ## Ingredients
 
-- 75 g dry brown rice, cooked, or about 225 g cooked brown rice
-- 225 g frozen shrimp, thawed
+- 32 g dry brown rice, cooked, or about 96 g cooked brown rice
+- 1 full 16 oz (454 g) package frozen raw shrimp, thawed
 - 250 g frozen broccoli
 - 1/2 medium avocado
 - 50 g spinach or other dark leafy greens
@@ -40,7 +40,7 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 1. Cook the brown rice, or reheat cooked brown rice if already prepared.
 2. If thawing is needed, thaw the shrimp in a bowl of cold water for 20–30 minutes.
 3. Steam or microwave the broccoli until hot.
-4. Steam the shrimp for about 4–6 minutes, until just cooked through.
+4. Steam the shrimp for about 4–6 minutes, until just cooked through (145°F internally).
 5. Add the rice, broccoli, greens, and shrimp to a bowl.
 6. Add 1/2 avocado on top.
 7. Season with mustard, white vinegar, garlic powder, black pepper, iodized salt, and hot sauce or red pepper flakes if desired.
@@ -49,5 +49,6 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 - This is intended to use 1/2 avocado rather than a weighed amount.
 - Do not add oil by default; the avocado already provides the fat for the meal.
-- If using cooked rice from a batch, use about 225 g cooked rice as the target portion.
-- If the meal comes out short of 700 calories because the avocado is small, add a piece of fresh fruit rather than adding oil.
+- If using cooked rice from a batch, use about 96 g cooked rice as the target portion, or the cooked equivalent of 32 g dry rice if the actual batch yield is known.
+- Use the entire shrimp package; do not weigh shrimp after cooking. Count the package as 360 calories regardless of cooked yield, assuming the usual brand. Check the label if changing brands. Other estimates assume approximately 75 g edible avocado and 10 g mustard. Protein is estimated from a typical label of 18 g per 90-calorie serving (four servings per package).
+- If the meal comes out short of 700 calories because the avocado is small, add a small portion of fresh fruit rather than adding oil.
