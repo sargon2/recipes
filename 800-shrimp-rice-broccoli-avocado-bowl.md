@@ -3,9 +3,9 @@ title: 800 Calorie Shrimp Rice Broccoli Avocado Bowl
 intended_meal: dinner
 servings: 1
 calories: 800
-protein_g: 68
-fiber_g: 17
-calorie_note: Approximate; varies by shrimp brand, avocado size, rice yield, and sauce amounts.
+protein_g: 85
+fiber_g: 16
+calorie_note: Approximate; assumes 360 calories per 16 oz shrimp package; varies by brand, avocado size, rice yield, and sauce amounts.
 tags:
   - high-protein
   - high-fiber
@@ -23,8 +23,8 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 ## Ingredients
 
-- 100 g dry brown rice, cooked, or about 300 g cooked brown rice
-- 250 g frozen shrimp, thawed
+- 60 g dry brown rice, cooked, or about 180 g cooked brown rice
+- 1 full 16 oz (454 g) package frozen raw shrimp, thawed
 - 250 g frozen broccoli
 - 1/2 medium avocado
 - 50 g spinach or other dark leafy greens
@@ -49,6 +49,6 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 - This is intended to use 1/2 avocado rather than a weighed amount.
 - Do not add oil by default; the avocado already provides the fat for the meal.
-- If using cooked rice from a batch, use about 300 g cooked rice as the target portion, or the cooked equivalent of 100 g dry rice if the actual batch yield is known.
-- Nutrition estimates assume approximately 75 g edible avocado, raw peeled shrimp without ice glaze, and 10 g mustard. Actual shrimp nutrition varies by brand.
+- If using cooked rice from a batch, use about 180 g cooked rice as the target portion, or the cooked equivalent of 60 g dry rice if the actual batch yield is known.
+- Use the entire shrimp package; do not weigh shrimp after cooking. Count the package as 360 calories regardless of cooked yield, assuming the usual brand. Check the label if changing brands. Other estimates assume approximately 75 g edible avocado and 10 g mustard. Protein is estimated from a typical label of 18 g per 90-calorie serving (four servings per package).
 - If the meal comes out short of 800 calories because the avocado is small, add a small portion of fresh fruit rather than adding oil.
