@@ -24,7 +24,7 @@ A high-protein, high-fiber brunch built around overnight oats, Greek yogurt, ber
 
 - 75 g rolled oats
 - 12 g chia seeds
-- 210 g water
+- 190 g water
 
 ### Morning additions
 
