@@ -35,9 +35,9 @@ A savory hot brunch built around potato, eggs, cottage cheese, greens, berries, 
 
 ## Instructions
 
-1. Microwave or bake the potato until tender.
+1. Cut the unpeeled potato into bite-sized cubes (about 2.5 cm). Place in a microwave-safe bowl with 1–2 tbsp water, cover loosely, and microwave on high for 5 minutes. Stir, then continue in 1-minute increments until fork-tender. Drain any excess water.
 2. Warm the spinach until wilted, or serve it raw if preferred.
-3. Split the potato and top with spinach, sliced boiled eggs, and 1/2 avocado.
+3. Combine the potato cubes with the spinach, sliced boiled eggs, and 1/2 avocado in a bowl, salad-style.
 4. Add everything bagel seasoning and black pepper.
 5. Serve with cottage cheese and frozen berries on the side.
 6. Add mustard or hot sauce if desired.
