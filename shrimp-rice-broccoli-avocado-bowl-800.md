@@ -23,7 +23,7 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 ## Ingredients
 
-- 60 g dry brown rice, cooked, or about 180 g cooked brown rice
+- 60 g dry long-grain brown rice (or its cooked equivalent from a batch)
 - 1 full 16 oz (454 g) package frozen raw shrimp, thawed
 - 250 g frozen broccoli
 - 1/2 medium avocado
@@ -37,7 +37,7 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 ## Instructions
 
-1. Cook the brown rice, or reheat cooked brown rice if already prepared.
+1. Cook the brown rice in the Zojirushi rice cooker with 180 g water (1:3 rice-to-water ratio by weight), or reheat the equivalent portion if already prepared.
 2. If thawing is needed, thaw the shrimp in a bowl of cold water for 20–30 minutes.
 3. Steam or microwave the broccoli until hot.
 4. Steam the shrimp for about 4–6 minutes, until just cooked through (145°F internally).
@@ -49,6 +49,6 @@ A single-serving freezer-and-pantry dinner built around shrimp, brown rice, broc
 
 - This is intended to use 1/2 avocado rather than a weighed amount.
 - Do not add oil by default; the avocado already provides the fat for the meal.
-- If using cooked rice from a batch, use about 180 g cooked rice as the target portion, or the cooked equivalent of 60 g dry rice if the actual batch yield is known.
+- A single 60 g dry rice batch cooked with 180 g water yielded 117 g cooked long-grain brown rice. Cooked yield can vary with batch size, so use the entire single-serving batch. For a larger batch, portion according to its actual cooked yield: total cooked weight × (60 g / total dry rice weight).
 - Use the entire shrimp package; do not weigh shrimp after cooking. Count the package as 360 calories regardless of cooked yield, assuming the usual brand. Check the label if changing brands. Other estimates assume approximately 75 g edible avocado and 10 g mustard. Protein is estimated from a typical label of 18 g per 90-calorie serving (four servings per package).
 - If the meal comes out short of 800 calories because the avocado is small, add a small portion of fresh fruit rather than adding oil.
