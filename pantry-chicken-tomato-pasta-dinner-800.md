@@ -5,7 +5,7 @@ servings: 1
 calories: 800
 protein_g: 56
 fiber_g: 23
-calorie_note: Approximate; varies by pasta and olive brands, Rao's sauce variety, canned chicken drained weight, bean amount, and vegetable choice. Olive calories assume roughly 50 calories per 30 g; use the can's nutrition label for greater precision.
+calorie_note: Approximate; uses Barilla whole wheat pasta (180 kcal per 56 g dry), Rao's Marinara (100 kcal per 125 g), canned chicken (90 kcal per can), and olives (15 kcal per 15 g). Drained black bean calories are estimated pending a measured drained-can yield; totals also vary with the vegetable choice.
 tags:
   - high-protein
   - high-fiber
@@ -27,7 +27,7 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 - 1 5 oz can chicken, drained
 - 185 g Rao's pasta sauce
 - 130 g black beans, drained and rinsed
-- 30 g canned black olives, drained and sliced (pitted)
+- 120 g canned black olives, drained and sliced (pitted)
 - 100 g spinach or other dark leafy greens, or 100 g frozen broccoli florets
 - Iodized salt, to taste
 
@@ -42,7 +42,7 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 ## Notes
 
 - This is the pantry version of a pasta dinner. It uses canned chicken rather than a cooked chicken breast.
-- Relative to the first 800-calorie version, 15 g less dry pasta (roughly 50 calories) makes room for 30 g black olives (roughly 50 calories). The Rao's sauce stays at 185 g to keep the pasta saucy.
-- Compared with the original 700-calorie version, the sauce is increased from 125 g to 185 g and black olives are added. Exact calories depend on the product labels.
+- The olives contribute approximately 120 calories at 15 calories per 15 g. Estimated meal total: 797–809 calories, assuming roughly 143 calories for 130 g drained black beans.
+- Compared with the 700-calorie version, this uses 60 g more Rao's sauce and 50 g more olives.
 - Frozen broccoli is a direct alternative to the spinach. Microwave it separately before adding it to the sauce.
-- Do not add oil by default; the pasta, beans, chicken, and sauce already bring this close to the 800-calorie target.
+- Do not add oil by default; the pasta, beans, chicken, sauce, and olives already bring this close to the 800-calorie target.
