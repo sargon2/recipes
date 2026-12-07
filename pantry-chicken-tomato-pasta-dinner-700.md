@@ -5,7 +5,7 @@ servings: 1
 calories: 700
 protein_g: 55
 fiber_g: 20
-calorie_note: Approximate; varies by pasta brand, Rao's sauce variety, canned chicken drained weight, bean amount, and vegetable choice.
+calorie_note: Approximate; uses Barilla whole wheat pasta (180 kcal per 56 g dry), Rao's Marinara (100 kcal per 125 g), canned chicken (90 kcal per can), and olives (15 kcal per 15 g). Drained black bean calories are estimated pending a measured drained-can yield; totals also vary with the vegetable choice.
 tags:
   - high-protein
   - high-fiber
@@ -19,7 +19,7 @@ tags:
 
 # 700 Calorie Pantry Chicken Tomato Pasta Dinner
 
-A single-serving pantry dinner built around whole wheat pasta, canned chicken, Rao's pasta sauce, beans, and spinach or frozen broccoli.
+A single-serving pantry dinner built around whole wheat pasta, canned chicken, Rao's pasta sauce, beans, black olives, and spinach or frozen broccoli.
 
 ## Ingredients
 
@@ -27,6 +27,7 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 - 1 5 oz can chicken, drained
 - 125 g Rao's pasta sauce
 - 130 g black beans, drained and rinsed
+- 70 g canned black olives, drained and sliced (pitted)
 - 100 g spinach or other dark leafy greens, or 100 g frozen broccoli florets
 - Iodized salt, to taste
 
@@ -35,11 +36,12 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 1. Boil water. Add salt. Add pasta and cook until al dente, about 6 mins.
 2. If using frozen broccoli, microwave 100 g from frozen for 3 minutes.
 3. Stir the drained pasta, drained chicken and black beans into the sauce. Add the spinach, other leafy greens, or cooked broccoli.
-5. (Optional) Microwave the entire bowl until the leafy greens are wilted, if using, and everything is hot.
+4. (Optional) Microwave the entire bowl until the leafy greens are wilted, if using, and everything is hot.
+5. Top with the drained, sliced black olives before serving.
 
 ## Notes
 
 - This is the pantry version of a pasta dinner. It uses canned chicken rather than a cooked chicken breast.
-- Rao's pasta sauce is more calorie-dense than plain crushed tomatoes, so the pasta is reduced from 100 g to 85 g dry to keep the meal near the 700-calorie target.
+- The olives contribute approximately 70 calories at 15 calories per 15 g. Estimated meal total: 699–711 calories, assuming roughly 143 calories for 130 g drained black beans.
 - Frozen broccoli is a direct alternative to the spinach. Microwave it separately before adding it to the sauce.
-- Do not add oil by default; the pasta, beans, chicken, and sauce already bring this close to the 700-calorie target.
+- Do not add oil by default; the pasta, beans, chicken, sauce, and olives already bring this close to the 700-calorie target.
