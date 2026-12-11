@@ -40,7 +40,7 @@ A whole microwaved russet potato with a generous Greek-yogurt topping, alongside
 
 ## Instructions
 
-1. Scrub the potato and pierce the skin several times with a fork. Microwave it whole on high for 5–6 minutes, turn it over, and continue in 1-minute increments until fork-tender throughout. Let it rest briefly.
+1. Scrub the potato and pierce the skin several times with a fork. Microwave it whole on high for 6 minutes (8 minutes for a larger potato), turning it over halfway through. Continue in 1-minute increments if needed until fork-tender throughout. Let it rest briefly.
 2. While the potato cooks, drain the canned salmon and drain and rinse the black beans.
 3. Put the beans, spinach, and sauerkraut directly in a microwave-safe serving bowl. Cover loosely and microwave fresh spinach for 60–90 seconds, or frozen spinach for about 4 minutes, stirring halfway through. Continue as needed until the spinach is heated throughout and the mixture is warm. Drain excess water if necessary.
 4. Stir mustard, black pepper, and optional garlic powder into the warm bean-and-greens mixture. Add the salmon and half an avocado.
