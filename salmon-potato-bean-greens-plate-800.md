@@ -24,7 +24,7 @@ A whole microwaved russet potato with a generous Greek-yogurt topping, alongside
 
 ## Ingredients
 
-- 1 medium-large russet potato (about 300 g raw)
+- 1 whole russet potato (use the size available; 300 g raw is the reference weight for the estimate)
 - 1 5 oz can salmon, drained
 - 90 g black beans, drained and rinsed
 - 100 g spinach (fresh or frozen) or other dark leafy greens
@@ -50,6 +50,6 @@ A whole microwaved russet potato with a generous Greek-yogurt topping, alongside
 ## Notes
 
 - Keep the potato whole while microwaving; split it only after cooking.
-- The generous yogurt topping is the main adjustment from the 700-calorie version. The larger potato and extra spinach help make this a satisfying dinner.
+- The generous yogurt topping is the main adjustment from the 700-calorie version. The potato and extra spinach help make this a satisfying dinner. Potato size may vary; use the whole potato you have rather than trying to match the reference weight.
 - Approximate calorie estimate: potato 230, salmon 100, drained beans 110, spinach 23, sauerkraut 10, half avocado 120, Greek yogurt 212. Total about 805 kcal; actual values vary, especially for drained beans and avocado size.
 - The Greek yogurt amount is based on the staple-food label (120 kcal per 170 g). The salmon is based on the staple-food label (100 kcal per can).
