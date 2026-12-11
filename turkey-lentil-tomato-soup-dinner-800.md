@@ -7,7 +7,7 @@ soup_calories_per_serving: 500
 protein_g: 45
 fiber_g: 22
 prep_time_minutes: 90
-calorie_note: Approximate; varies by turkey, bread, fruit size, and final soup yield.
+calorie_note: Approximate; varies by turkey, bread, fruit size, and final soup yield. Nutrition estimates use baby carrots; celery will differ slightly.
 equipment:
   - 8 qt stock pot
   - 3.2-cup borosilicate glass storage containers
@@ -31,7 +31,7 @@ Each dinner is:
 
 - 1/4 of the soup
 - 2 slices whole wheat bread, about 34 g and 90 calories
-- 150 g baby carrots
+- 150 g baby carrots or celery
 - 1 medium orange or similar fresh fruit
 
 Approximate dinner total: 770-820 calories.
@@ -81,6 +81,6 @@ Makes 4 large soup servings.
 
 ## Notes
 
-- The soup itself is intentionally around 500 calories per serving. The toast, carrots, and fruit make it a complete dinner.
+- The soup itself is intentionally around 500 calories per serving. The toast, vegetable side, and fruit make it a complete dinner.
 - Use 250 g dry lentils for the standard version. More lentils would make the containers very full and push the soup toward a stew.
 - If using an apple instead of an orange, the full dinner may be a little higher in calories.

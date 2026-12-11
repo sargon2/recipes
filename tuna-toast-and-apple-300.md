@@ -39,4 +39,4 @@ A savory, high-protein tuna toast with fresh fruit on the side for sweetness, cr
 
 - A typical can of tuna, the bread, and a medium apple total about 300 calories.
 - Do not add mayo by default; it pushes the snack above 300 calories.
-- The apple is already covered by the fresh-fruit staple and adds sweetness and fiber. Baby carrots can replace it when more volume and a fully savory snack sound better.
+- The apple is already covered by the fresh-fruit staple and adds sweetness and fiber. Baby carrots or celery can replace it when more volume and a fully savory snack sound better.

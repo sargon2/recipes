@@ -5,7 +5,7 @@ servings: 3
 calories: 700
 protein_g: 70
 fiber_g: 12
-calorie_note: Approximate; varies mostly by chicken breast size, rice yield, and vegetable choice.
+calorie_note: Approximate; varies mostly by chicken breast size, rice yield, and vegetable choice. Nutrition estimates use baby carrots; celery will differ slightly.
 equipment:
   - oven
   - instant-read thermometer
@@ -31,7 +31,7 @@ Each dinner is:
 - 1 roasted chicken breast
 - 60 g dry brown rice, cooked, or about 160-180 g cooked brown rice
 - 250 g broccoli or green beans
-- 150 g baby carrots
+- 150 g baby carrots or celery
 
 Approximate dinner total: 670-730 calories, depending mostly on chicken breast size.
 
@@ -57,7 +57,7 @@ Makes 3 servings.
 ### Vegetables and sides
 
 - 750 g broccoli or green beans
-- 450 g baby carrots
+- 450 g baby carrots or celery
 
 ## Instructions
 
@@ -69,12 +69,12 @@ Makes 3 servings.
 6. Rest the chicken for 5-10 minutes before portioning.
 7. Cook the brown rice in the rice cooker.
 8. Steam or microwave the broccoli or green beans.
-9. Portion each dinner with 1 chicken breast, 1/3 of the cooked rice, 250 g vegetables, and 150 g baby carrots.
+9. Portion each dinner with 1 chicken breast, 1/3 of the cooked rice, 250 g vegetables, and 150 g baby carrots or celery.
 
 ## Storage
 
 - Store the chicken, rice, and cooked vegetables in meal-prep containers.
-- Keep baby carrots separate if preferred for crunch.
+- Keep baby carrots or celery separate if preferred for crunch.
 - Refrigerate portions planned within 4 days.
 - Reheat chicken, rice, and vegetables in the microwave until hot.
 
