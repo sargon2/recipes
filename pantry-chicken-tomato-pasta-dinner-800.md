@@ -26,7 +26,7 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 - 85 g dry whole wheat pasta
 - 1 5 oz can chicken, drained
 - 185 g Rao's pasta sauce
-- 130 g black beans, drained and rinsed
+- 120 g black beans, drained and rinsed
 - 120 g canned black olives, drained and sliced (pitted)
 - 100 g spinach or other dark leafy greens, or 100 g frozen broccoli florets
 - Iodized salt, to taste
@@ -42,7 +42,7 @@ A single-serving pantry dinner built around whole wheat pasta, canned chicken, R
 ## Notes
 
 - This is the pantry version of a pasta dinner. It uses canned chicken rather than a cooked chicken breast.
-- The olives contribute approximately 120 calories at 15 calories per 15 g. Estimated meal total: 797–809 calories, assuming roughly 143 calories for 130 g drained black beans.
+- The olives contribute approximately 120 calories at 15 calories per 15 g. Estimated meal total: 797–809 calories, assuming roughly 143 calories for 120 g drained black beans.
 - Compared with the 700-calorie version, this uses 60 g more Rao's sauce and 50 g more olives.
 - Frozen broccoli is a direct alternative to the spinach. Microwave it separately before adding it to the sauce.
 - Do not add oil by default; the pasta, beans, chicken, sauce, and olives already bring this close to the 800-calorie target.
